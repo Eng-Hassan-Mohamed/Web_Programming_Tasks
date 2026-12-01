@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Username</title>
+    <link rel="stylesheet" href="./sign_up_form.css">
+    <script src="./sign_up_form.js" defer></script>
+
+</head>
+<body>
+
+    <div class="container">
+
+        <h3>Create Username</h3>
+
+        <form id="myForm">
+
+            <label>Username</label>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter username"
+                minlength="5"
+                pattern="[A-Za-z0-9]+"
+            >
+
+            <div id="message"></div>
+
+            <button type="submit" id="submitBtn" disabled>
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

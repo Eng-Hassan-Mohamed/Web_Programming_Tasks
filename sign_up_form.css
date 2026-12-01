@@ -1,0 +1,51 @@
+ body {
+            font-family: Arial;
+            margin: 50px;
+        }
+
+        .container {
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+        }
+
+        h3 {
+            text-align: center;
+        }
+
+        input {
+            width: 95%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background-color: #4935db;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:disabled {
+            background-color: gray;
+            cursor: not-allowed;
+        }
+
+        .error {
+            color: red;
+            font-size: 13px;
+        }
+
+        .success {
+            color: green;
+            font-size: 13px;
+        }
+
+        /* Bonus: CSS validation */
+        input:invalid:not(:placeholder-shown) {
+            border: 1px solid red;
+        }
