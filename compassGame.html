@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compass Game</title>
+    <link rel="stylesheet" href="./compassGame.css">
+    <script src="./compassGame.js" defer></script>
+</head>
+
+<body>
+
+    <h2>Compass Game</h2>
+
+    <p>
+        The direction letters on the "compass" are scrambled.
+        Press the arrows to properly position the direction letters.
+    </p>
+
+    <!-- Compass -->
+    <table>
+        <tr>
+            <td>
+                <button class="arrow diagonal" onclick="swap('top', 'left')">
+                    ↔
+                </button>
+            </td>
+
+            <td id="top" class="direction"></td>
+
+            <td></td>
+        </tr>
+
+        <tr>
+            <td id="left" class="direction"></td>
+
+            <td>
+                <button class="arrow" onclick="swap('left', 'right')">
+                    ↔
+                </button>
+            </td>
+
+            <td id="right" class="direction"></td>
+        </tr>
+
+        <tr>
+            <td></td>
+
+            <td id="bottom" class="direction"></td>
+
+            <td>
+                <button class="arrow diagonal" onclick="swap('right', 'bottom')">
+                    ↔
+                </button>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Game controls -->
+    <div class="controls">
+
+        <p>
+            To restart the game, press <i>Restart</i>, enter N, S, E,
+            and W in any order in the boxes below and then press <i>Update</i>.
+        </p>
+
+        <button onclick="restart()">Restart</button>
+
+        <br><br>
+
+        Top:
+        <input type="text" id="topInput" maxlength="1" disabled>
+
+        Left:
+        <input type="text" id="leftInput" maxlength="1" disabled>
+
+        Right:
+        <input type="text" id="rightInput" maxlength="1" disabled>
+
+        Bottom:
+        <input type="text" id="bottomInput" maxlength="1" disabled>
+
+        <br><br>
+
+        <button id="updateButton" onclick="updateCompass()" disabled>
+            Update
+        </button>
+
+    </div>
+
+    <!-- Warning for browsers with JavaScript disabled -->
+    <noscript>
+        <p style="color: red;">
+            Warning: JavaScript is disabled in your browser.
+            Please enable JavaScript to play this game.
+        </p>
+    </noscript>
+
+</body>
+</html>
